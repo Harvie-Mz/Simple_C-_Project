@@ -1,0 +1,16 @@
+D:\Projects\dotnet\project1\bin\Debug\net11.0\project1.exe
+D:\Projects\dotnet\project1\bin\Debug\net11.0\project1.deps.json
+D:\Projects\dotnet\project1\bin\Debug\net11.0\project1.runtimeconfig.json
+D:\Projects\dotnet\project1\bin\Debug\net11.0\project1.runtimeconfig.dev.json
+D:\Projects\dotnet\project1\bin\Debug\net11.0\project1.dll
+D:\Projects\dotnet\project1\bin\Debug\net11.0\project1.pdb
+D:\Projects\dotnet\project1\obj\Debug\net11.0\project1.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects\dotnet\project1\obj\Debug\net11.0\project1.AssemblyInfoInputs.cache
+D:\Projects\dotnet\project1\obj\Debug\net11.0\project1.AssemblyInfo.cs
+D:\Projects\dotnet\project1\obj\Debug\net11.0\project1.csproj.CoreCompileInputs.cache
+D:\Projects\dotnet\project1\obj\Debug\net11.0\project1.dll
+D:\Projects\dotnet\project1\obj\Debug\net11.0\refint\project1.dll
+D:\Projects\dotnet\project1\obj\Debug\net11.0\project1.pdb
+D:\Projects\dotnet\project1\obj\Debug\net11.0\project1.genruntimeconfig.cache
+D:\Projects\dotnet\project1\obj\Debug\net11.0\ref\project1.dll
+D:\Projects\dotnet\project1\obj\Debug\net11.0\project1.csproj.Up2Date
